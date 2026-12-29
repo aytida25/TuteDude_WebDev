@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.image-container {
+    width: 50vw;
+    height: 80vh;
+    margin: 10vh 25vw;
+}
+
+.image-container img {
+    display: block;
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+}
+
+.image-container button {
+    display: block;
+    width: 100%;
+    height: 20%;
+    border: 1px solid #333;
+    background: linear-gradient(to bottom, #000000, #ce6c42);
+    color: rgb(255, 129, 129);
+    font: 4vmin Arial, sans-serif;
+    cursor: pointer;
+}
