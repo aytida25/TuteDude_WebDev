@@ -244,8 +244,8 @@ p {
     }
 
     .menu-list {
-        display: none;
-        position: absolute;
+        display: flex;
+        position: fixed;
         top: 0;
         right: 0;
         z-index: 10;
@@ -257,6 +257,10 @@ p {
         align-items: center;
         justify-content: center;
         gap: 1.5rem;
+        transform: translateX(100%);
+        visibility: hidden;
+        pointer-events: none;
+        transition: transform 300ms ease, visibility 0s linear 300ms;
     }
 
     .menu-list a {
@@ -266,6 +270,9 @@ p {
 
     .menu-toggle:focus + .menu-list,
     .mobile-menu:focus-within .menu-list {
-        display: flex;
+        transform: translateX(0);
+        visibility: visible;
+        pointer-events: auto;
+        transition: transform 300ms ease, visibility 0s;
     }
 }
