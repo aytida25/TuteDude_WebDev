@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #263946; }
+.login-page { display: flex; min-height: 100vh; }
+.illustration, .login-panel { flex: 1; display: flex; align-items: center; justify-content: center; }
+.illustration { background: #0fa7f4; }
+.illustration img { width: min(78%, 440px); max-height: 75vh; }
+.login-panel { background: #f0f9fd; padding: 5vw; }
+.form-content { width: min(100%, 430px); }
+h1 { margin: 0; text-align: center; font-size: clamp(2rem, 3vw, 3rem); }
+p { text-align: center; color: #708596; }
+.form-content > p { margin: 0.5rem 0 2.5rem; }
+label { display: block; margin: 1rem 0 0.4rem; font-size: 0.9rem; }
+input { width: 100%; padding: 1.1rem; border: 0; border-radius: 0.7rem; font: inherit; background: #fff; }
+input:focus { outline: 2px solid #0ba5f5; }
+.forgot { display: block; margin: 0.5rem 0 1.5rem; text-align: right; color: #263946; font-size: 0.85rem; }
+button { width: 100%; padding: 1.1rem; border: 0; border-radius: 0.7rem; background: #08a5fa; color: white; font: inherit; cursor: pointer; }
+button:hover { background: #0087d6; }
+.register { margin-top: 2rem !important; font-size: 0.85rem; }
+.register a { color: #087de5; text-decoration: none; }
+@media (max-width: 650px) { .login-page { flex-direction: column; } .illustration { min-height: 30vh; } .illustration img { max-height: 27vh; } .login-panel { min-height: 70vh; padding: 1.5rem; } }
