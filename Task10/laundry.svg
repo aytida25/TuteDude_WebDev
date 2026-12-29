@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520">
+  <style>
+    .drum-bubbles { transform-origin: 283px 315px; animation: spin 3s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .drum-bubbles { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#e9faff"/><stop offset="1" stop-color="#bdeaff"/>
+    </linearGradient>
+    <linearGradient id="steel" x2=".8" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#d5edff"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#103163"/><stop offset="1" stop-color="#147bea"/>
+    </linearGradient>
+    <g id="bubble">
+      <circle r="18" fill="url(#sky)" stroke="#89dafa" stroke-width="2"/>
+      <path d="M-11 -3Q-10 -10 -3 -11" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <circle cx="287" cy="265" r="225" fill="url(#sky)"/>
+  <ellipse cx="285" cy="463" rx="240" ry="16" fill="#99d6fc"/>
+  <rect x="165" y="115" width="292" height="346" rx="25" fill="#4798e6"/>
+  <rect x="135" y="115" width="296" height="346" rx="24" fill="url(#steel)" stroke="#98cbef" stroke-width="3"/>
+  <path d="M136 188H430" stroke="#acd5ef" stroke-width="3"/>
+  <rect x="157" y="139" width="76" height="26" rx="6" fill="#b1d8f4"/>
+  <path d="M171 146H219" stroke="white" stroke-width="4"/>
+  <circle cx="283" cy="152" r="23" fill="#83b6e6"/>
+  <circle cx="283" cy="150" r="19" fill="white"/>
+  <path d="M283 136V145" stroke="#0872de" stroke-width="4"/>
+  <rect x="337" y="137" width="72" height="30" rx="6" fill="#153762"/>
+  <text x="350" y="158" font-family="monospace" font-size="19" fill="#79f6ff">0:25</text>
+  <circle cx="283" cy="321" r="116" fill="#aacfee"/>
+  <circle cx="283" cy="315" r="112" fill="white"/>
+  <circle cx="283" cy="315" r="98" fill="url(#glass)" stroke="#2961a5" stroke-width="9"/>
+  <path d="M193 331Q227 298 282 329T373 331A92 92 0 0 1 193 331" fill="#53d8fb"/>
+  <path d="M202 353Q245 373 290 348T366 352A91 91 0 0 1 202 353" fill="#139bfa"/>
+  <path d="M216 295Q226 254 267 247" fill="none" stroke="#fff" opacity=".45" stroke-width="13" stroke-linecap="round"/>
+  <g class="drum-bubbles" fill="white" opacity=".8">
+    <circle cx="250" cy="343" r="6"/><circle cx="270" cy="364" r="9"/><circle cx="321" cy="310" r="7"/>
+  </g>
+  <g stroke-width="3">
+    <rect x="200" y="85" width="188" height="30" rx="15" fill="#0a82ed" stroke="#0769c1"/>
+    <rect x="213" y="55" width="171" height="30" rx="15" fill="#ffb551" stroke="#ff9836"/>
+    <rect x="228" y="27" width="145" height="28" rx="14" fill="#fff" stroke="#bde1fb"/>
+  </g>
+  <path d="M39 372Q62 313 102 348Q128 306 162 356L197 385H45" fill="#ffb551"/>
+  <path d="M79 379Q94 329 129 347T187 384" fill="#fff"/>
+  <path d="M33 375H204L184 451Q182 463 170 463H65Q53 463 51 451Z" fill="#0872de"/>
+  <rect x="26" y="366" width="185" height="17" rx="8" fill="#329efa"/>
+  <path d="M72 401L78 439M103 401L105 439M134 401L132 439M165 401L159 439" stroke="#96ddff" stroke-width="11" stroke-linecap="round"/>
+  <use href="#bubble" x="89" y="149"/><use href="#bubble" x="469" y="81"/>
+  <use href="#bubble" x="504" y="236"/><use href="#bubble" x="106" y="294"/>
+  <path d="M105 66q3 22 21 24q-18 3 -21 24q-3 -21 -21 -24q18 -2 21 -24M490 329q4 29 28 32q-24 3 -28 32q-4 -29 -28 -32q24 -3 28 -32" fill="#ffae32"/>
+</svg>
